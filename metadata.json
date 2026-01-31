@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Work Order Receive & Automate Prototype",
+  "description": "A logic demonstration of multi-level Work Order execution, highlighting the impact of automated prerequisite steps on inventory accuracy and the pitfalls of manual receipt.",
+  "requestFramePermissions": []
+}
